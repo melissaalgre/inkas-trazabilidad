@@ -1,0 +1,13 @@
+target/
+logs/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+.DS_Store
+
+# Credenciales locales (nunca al repositorio)
+src/main/resources/db-local.properties
+.env
